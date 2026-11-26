@@ -1,0 +1,138 @@
+{
+  "runId": "scheduled-45802143164",
+  "state": "done",
+  "week": "2026-W49",
+  "posts": [
+    {
+      "postId": "OJV-202649-M",
+      "day": "Monday",
+      "date": "2026-11-30",
+      "slot": "awareness",
+      "archetype": "A",
+      "archetypeName": "China signal to tour",
+      "ctaTier": "soft",
+      "hookPattern": "number-first",
+      "copy": "2.1%. That is how much XPeng's vehicle deliveries grew in the third quarter of 2026. Its revenue grew 19.1%.\n\nThe gap between those two numbers is the story, and it is not really a car story.\n\nFrom a desk in Stuttgart or Detroit, the quarter reads like a carmaker treading water: 118,390 vehicles delivered, barely more than a year earlier, and a net loss that widened to RMB0.87 billion.\n\nRead the rest of the same filing and the company describes itself differently. Turing AI chips. Approval for L4 robotaxi demonstration operations. A next-generation humanoid robot it says is heading for mass production by year-end.\n\nIt also guides fourth-quarter deliveries to 169,000 to 174,000, up roughly 45% to 50%.\n\nNone of that is proof. It does tell you what a Chinese carmaker thinks it is building: a physical AI company that happens to ship cars.\n\nWhat a filing cannot show you is whether the suppliers behind it are moving the same way, with the same chip, sensor and actuator makers serving a car line one quarter and a robot line the next. You see that on factory floors in southern China, not in a 6-K.\n\nThis is commentary, not a view on the stock.\n\nIf you want to see this on the ground for yourself, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#China #DeepTech #Robotics #EV",
+      "entities": [
+        "XPeng"
+      ],
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001810997/000119312526461897/d182197dex991.htm",
+      "sourcePublisher": "XPeng Inc. via SEC EDGAR (Form 6-K, Exhibit 99.1, 16 November 2026)",
+      "firstComment": "Source: XPeng Q3 2026 results, SEC filing, 16 November 2026: https://www.sec.gov/Archives/edgar/data/0001810997/000119312526461897/d182197dex991.htm?utm_source=linkedin&utm_medium=organic&utm_campaign=A-OJV202649-M",
+      "disclosure": "This is commentary, not a view on the stock.",
+      "verified": true,
+      "verificationNotes": "Read from the SEC exhibit on 26 Nov 2026. Revenue RMB24.28bn up 19.1% YoY; deliveries 118,390 up 2.1% from 116,007; net loss RMB0.87bn vs RMB0.38bn; Turing AI chips, L4 robotaxi demonstration approval and next-gen humanoid robot toward mass production by year-end all quoted from the release; Q4 guidance 169,000 to 174,000 deliveries, about 45.38% to 49.68% YoY (rounded in copy to roughly 45% to 50%). The supplier paragraph contains no numbers and names no supplier. The robotics funding round was left out (secondary only).",
+      "styleGate": [],
+      "image": "",
+      "altText": "Robot arms working on car bodies along a factory assembly line that stretches into the background.",
+      "needsTeamPhoto": true,
+      "photoBrief": "Nothing in the manifest is tagged A. Subject: a car or electronics assembly line with robot arms at work. Setting: factory floor. Framing: line receding so the scale reads, eye level, landscape, no faces, no readable brand or logo. No partner in frame. No XPeng imagery or logo. Or reply text only.",
+      "photoQuery": "robot arms on a car factory assembly line",
+      "whyThisSlot": "Monday awareness, soft. A is not on a Monday streak (W46 A, W47 A, W48 C). Fresh, dated China deep-tech results with checkable numbers in a primary filing; XPeng appears in no weekly, library or posted row. SMIC Q3 2026 was verified first and dropped because SMIC was OJV-202644-M on 26 Oct (90-day entity window). The trek is over, so no trek mention.",
+      "blockers": [
+        "Photo per the brief, or a text-only decision"
+      ],
+      "draftPath": ".claude/skills/ojv-linkedin/drafts/2026-W49/OJV-202649-M-archetypeA-xpeng-q3-gap.md (written to runs/scheduled-45802143164/drafts/2026-W49/OJV-202649-M-archetypeA-xpeng-q3-gap.md because the session could not write under .claude/)",
+      "charCount": 1295
+    },
+    {
+      "postId": "OJV-202649-W",
+      "day": "Wednesday",
+      "date": "2026-12-02",
+      "slot": "proof",
+      "archetype": "C",
+      "archetypeName": "Asia into the West",
+      "ctaTier": "medium",
+      "hookPattern": "contrarian-bet",
+      "copy": "Would you bet against a Filipino chicken chain in America because Americans already have plenty of fried chicken?\n\nJollibee's US business did nearly $390 million of sales in 2025, up 17%, with about 80 locations open, per Nation's Restaurant News.\n\nThe company says local customers make up 60% of its US patronage. This is not a brand living off the diaspora.\n\nThe obvious way into a market that crowded was to look like the incumbents. Jollibee went the other way.\n\n\"We do not try to succeed by becoming a copy of another chicken brand,\" its global CMO, David Beal, told NRN. He named what it leads on instead: the taste and quality of Chickenjoy, and good value.\n\nSo the US menu still carries Chickenjoy, Jolly Spaghetti and Peach Mango Pie, with chicken burgers, tenders and nuggets added alongside.\n\nThe product was never the hard part. The story was. A brand built for people who grew up with it had to give everyone else a reason to walk in, and \"a version of what you already eat\" is not a reason.\n\nThat is the pattern in most Asia-to-West moves we see. The buyer, the price and the story have to be rebuilt for people who never knew you at home.\n\nRebuilding those three is what our GTM advisory is for.\n\nWe have never worked with Jollibee. This is commentary from the outside.\n\nIf you want your move into the West to look like this, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#GTM #Expansion #FoodAndBeverage #APAC",
+      "entities": [
+        "Jollibee",
+        "David Beal"
+      ],
+      "sourceUrl": "https://www.nrn.com/quick-service/jollibee-embraces-differentiation-over-imitation-in-u-s-market-push",
+      "sourcePublisher": "Nation's Restaurant News (Alicia Kelso, 29 September 2026)",
+      "firstComment": "Source: Nation's Restaurant News, Alicia Kelso, 29 September 2026: https://www.nrn.com/quick-service/jollibee-embraces-differentiation-over-imitation-in-u-s-market-push?utm_source=linkedin&utm_medium=organic&utm_campaign=C-OJV202649-W",
+      "disclosure": "We have never worked with Jollibee. This is commentary from the outside.",
+      "verified": true,
+      "verificationNotes": "Read from NRN on 26 Nov 2026. 2025 US sales nearly $390m, up 17%, 'with just 80 locations open'; local customers 60% of US patronage; Beal quotes 'We do not try to succeed by becoming a copy of another chicken brand' and 'the taste and quality of Chickenjoy, good value'; menu items as listed. Figures are trade press relaying company statements, not a JFC filing (JFC releases 403). Average unit volume omitted because sources conflict ($5m vs $4.5m); IPO plan omitted.",
+      "styleGate": [],
+      "image": "",
+      "altText": "A plate of fried chicken beside a small dish of spaghetti on a restaurant table.",
+      "needsTeamPhoto": true,
+      "photoBrief": "Nothing in the manifest fits: stage-bodw.jpg and forbes-summit.jpg carry third-party logos, mic.jpg (11 Nov) and studio-blazer.jpg (18 Nov) are inside the 60-day lockout, session.jpg needs consent. Subject: fried chicken with a side of spaghetti. Setting: a restaurant table. Framing: slight angle, warm light, landscape, no faces, nothing branded in frame. No partner in frame. No Jollibee logo or mascot. Or reply text only.",
+      "photoQuery": "plate of fried chicken and spaghetti on a restaurant table",
+      "whyThisSlot": "Wednesday proof, medium. D is coldest but no D lead on file has a verifiable rejection count. Every B candidate on file sits in Japan, Korea, India or China, all inside the 90-day entity window. C ran last Monday, not last Wednesday, so there is no slot streak. NRN supplies the mechanism (differentiation, not imitation) that earlier runs said this reserve lacked. Lexus was verified and dropped because library post OJV-L046 already tells it.",
+      "blockers": [
+        "Photo per the brief, or a text-only decision"
+      ],
+      "draftPath": ".claude/skills/ojv-linkedin/drafts/2026-W49/OJV-202649-W-archetypeC-jollibee-us.md (written to runs/scheduled-45802143164/drafts/2026-W49/OJV-202649-W-archetypeC-jollibee-us.md because the session could not write under .claude/)",
+      "charCount": 1438
+    }
+  ],
+  "rotation": {
+    "blockedArchetypes": [
+      "F (Friday slot: F2 ran the W47 and W48 Fridays, so a third would be 3 weeks running)",
+      "E (not a rotation block: no OJV news supplied, so no valid input)"
+    ],
+    "blockedEntities": [
+      "Unitree",
+      "Shanghai",
+      "Shenzhen",
+      "Notion",
+      "Japan",
+      "Canva",
+      "Melanie Perkins",
+      "Perth",
+      "SMIC",
+      "Omoda",
+      "Jaecoo",
+      "Chery",
+      "UK",
+      "Costco",
+      "Korea",
+      "Homeplus",
+      "E-Mart",
+      "Asics",
+      "Europe",
+      "Cambricon",
+      "Beijing",
+      "McDonald's",
+      "CITIC",
+      "Carlyle",
+      "China",
+      "National Bureau of Statistics of China",
+      "industrial robots",
+      "Lenovo",
+      "IBM",
+      "Purchase New York",
+      "Ajinomoto",
+      "Windsor Quality",
+      "\u0160koda",
+      "Kylaq",
+      "India",
+      "Pune"
+    ],
+    "blockedHookPatterns": [
+      "comparative-receipt",
+      "by-design",
+      "time-boxed-claim",
+      "hard-truth",
+      "local-claim-broken",
+      "reframe"
+    ]
+  },
+  "needsFromAuthor": [
+    "FRIDAY 4 DEC IS EMPTY, so this week has no hard CTA. E needs OJV news and none was supplied. F would be the third F2 Friday running (W47, W48). The trek is over, so a hard-CTA A is out. Tell us what OJV actually did this month (an event, workshop, portfolio move, partner on stage or judging, or a trek recap), with a photo, so an E post can run.",
+    "Held F2 for Friday 11 Dec: runs/scheduled-45802143164/held/OJV-202650-F-archetypeF2-intro-diagnostic.md (Super-Connector introductions diagnostic, passes the style gate). Before it runs, Naman confirms the four diagnostic areas (who, why they would take the call, the ask, what happens after) and a team photo is supplied: Naman across a small table from a founder, a short handwritten list between them, nothing legible, eye level, landscape. Text-only is acceptable. Use an E post instead if one arrives.",
+    "PHOTO NEEDED for OJV-202649-M (A, Monday 30 Nov): robot arms on a car or electronics assembly line, no logos, no faces, landscape. Licence-free stock is acceptable. Or reply text only.",
+    "PHOTO NEEDED for OJV-202649-W (C, Wednesday 2 Dec): fried chicken with a side of spaghetti on a restaurant table, nothing branded, no faces. Licence-free stock is acceptable. Or reply text only.",
+    "WRITE ACCESS: this CI session again could not write under .claude/skills/ (sixth week running). The W49 drafts, SCHEDULE.md and paste files are in runs/scheduled-45802143164/drafts/2026-W49/, and tracker rows to append are in runs/scheduled-45802143164/tracker-rows/. The W44 to W48 rows are also still unappended, so the on-disk rotation check is blind to everything after W37. It reported 0 recent entities and preferred C, E and F. This run applied the W44 to W48 rows by hand. Grant write access, or append the rows by hand, oldest week first.",
+    "Rotation script, for whoever maintains it: it stores F2 under a different label from F, and it blocks a slot streak only after three weeks have already run, one week later than the SKILL.md rule. Fix the script, never the draft.",
+    "Decide the next flagship offer. The China Tech Trek (13 to 17 Oct 2026) is over but is still the configured flagship. Fill in the ContraVC published source if another trek is planned.",
+    "Config: the DM keyword is TODO (config: DM keyword), so no post uses one. The enquiry destination was overridden to TODO (config: enquiry destination) for this run. Both posts still close with the fixed 'DM us, or write to us at hello@oj.ventures' line that the mandatory close and the style gate require. Confirm that address.",
+    "Image library: both clean partner shots are locked until January, and nothing is tagged A, E or F. Run image intake on trek, factory and working-session photos once a raw image folder path is configured."
+  ],
+  "notes": "Two posts, not three. The on-disk rotation check saw only W37. The W44 to W48 tracker rows left in runs/ were applied by hand: 36 entities and 6 hook patterns blocked, and a third F2 Friday blocked. Monday A (XPeng Q3 2026, SEC 6-K) and Wednesday C (Jollibee US, NRN 29 Sep 2026) are drafted, verified against the source, and pass the style gate. Sources go in the first comment, UTM tagged. Friday is empty; a gated F2 is held for 11 Dec. Verified but dropped: SMIC Q3 2026 (entity cooldown) and Lexus 1989 (already library OJV-L046). No library image was assigned, so the manifest is unchanged. No image intake ran (no raw folder in CI). Nothing was published, scheduled or committed.",
+  "generatedAt": "2026-11-26T10:41:18Z",
+  "workflowRunUrl": "https://github.com/socialballerina/ojvlinkedinpostingskill/actions/runs/45802143164"
+}

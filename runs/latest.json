@@ -1,644 +1,138 @@
 {
-  "runId": "tranche-sched-45157204056",
+  "runId": "scheduled-45802143164",
   "state": "done",
-  "mode": "tranche",
-  "requested": 10,
-  "written": 10,
-  "firstId": "OJV-L041",
-  "lastId": "OJV-L050",
+  "week": "2026-W49",
   "posts": [
     {
-      "postId": "OJV-L041",
-      "queueNo": 41,
+      "postId": "OJV-202649-M",
+      "day": "Monday",
+      "date": "2026-11-30",
+      "slot": "awareness",
       "archetype": "A",
       "archetypeName": "China signal to tour",
-      "ctaTier": "soft",
-      "hookPattern": "local-claim-broken",
-      "expires": "2027-05-20",
-      "copy": "Chinese robotaxi companies are supposed to be a China story. WeRide made RMB146.9 million of its third-quarter 2026 revenue abroad.\n\nThat is close to half of a RMB321.5 million quarter. The overseas line grew 171.5% on a year earlier, while total revenue grew 88.0%.\n\nWeRide reported a global driverless fleet of about 4,100 vehicles, more than 2,300 of them robotaxis, operating across 13 countries. Its Middle East fleet alone was about 600.\n\nIt is still losing money: RMB310.0 million in the quarter, roughly the size of its revenue.\n\nRead from a desk in London, that looks like a domestic champion exporting its losses. Two numbers say otherwise. Gross margin was 43.0%, up 10.1 points, and the company itself calls the overseas work its higher-margin business.\n\nWhat travels is not only the software. It is a vehicle, sensor and compute stack priced by a supply base that already builds at China's electric-vehicle volumes, sold into cities that want a driverless service without building that base themselves.\n\nThe ecosystem is the product, not the company.\n\nIf you want to see this on the ground for yourself, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#AutonomousDriving #Robotaxi #DeepTech #China",
-      "entities": [
-        "WeRide"
-      ],
-      "storyKey": "weride-q3-2026-overseas-revenue",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001867729/000110465926130438/tm2630019d1_ex99-1.htm",
-      "sourcePublisher": "WeRide Inc. via GlobeNewswire / SEC 6-K Exhibit 99.1",
-      "firstComment": "Source: WeRide Inc., third quarter 2026 financial results (GlobeNewswire, filed with the SEC as\nExhibit 99.1), 20 November 2026\nhttps://www.sec.gov/Archives/edgar/data/0001867729/000110465926130438/tm2630019d1_ex99-1.htm?utm_source=linkedin&utm_medium=organic&utm_campaign=A-OJV-L041",
-      "disclosure": "",
-      "verified": true,
-      "verificationNotes": "Weakest: fleet and country figures read as fetch-tool fragments of the SEC exhibit with no explicit as-of date; \"close to half\" is our arithmetic (146.9/321.5 = 45.7%). All figures are from the primary filing, fetched twice independently.",
-      "styleGate": [
-        "PASS  OJV-L041.md"
-      ],
-      "photoBrief": "PICK: a wide city road or multi-lane junction with traffic, shot from a footbridge or elevated\nwalkway, or a sensor or lidar unit on a bench in a robotics workshop. Landscape.\nAVOID: any WeRide, robotaxi or ride-hailing branding, which would imply a relationship. Any\nlicence plate or face in focus. A Middle East skyline, which would imply OJV was there.\nFALLBACK: text-only is acceptable.",
-      "altText": "A wide multi-lane city road with traffic, seen from an elevated walkway.",
-      "blockers": [],
-      "draftPath": "library/OJV-L041.md",
-      "charCount": 1221,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    },
-    {
-      "postId": "OJV-L042",
-      "queueNo": 43,
-      "archetype": "A",
-      "archetypeName": "China signal to tour",
-      "ctaTier": "soft",
-      "hookPattern": "reframe",
-      "expires": "2027-05-01",
-      "copy": "You can read 106,127 cars in a month as a China sales story. You cannot read where they go next without reading Stellantis.\n\nLeapmotor delivered a record 106,127 vehicles in October 2026, the fourth month in a row above 100,000. That was up 50.99% on a year earlier, and 772,666 for the year to the end of October, up 65.88%.\n\nThe part that matters outside China sits in one company. Leapmotor International, 51% owned by Stellantis, holds the exclusive rights to sell and build Leapmotor cars outside Greater China. In October 2026 it began mass production of the B10 at Zaragoza in Spain.\n\nRead from a desk in Paris or Detroit, a European carmaker taking control of a Chinese brand's export arm looks like a defensive hedge.\n\nFrom the supply side it looks like a division of labour. The cost was built at home, inside a dense base of battery, motor and electronics suppliers. The partner brings what that base cannot: dealers, approvals and a European factory floor.\n\nThe ecosystem is the product. The partner is the route out of it.\n\nIf you want to see this on the ground for yourself, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#ElectricVehicles #China #Manufacturing #Automotive",
-      "entities": [
-        "Leapmotor",
-        "Stellantis",
-        "Zaragoza"
-      ],
-      "storyKey": "leapmotor-oct-2026-100k-stellantis-zaragoza",
-      "sourceUrl": "https://cnevpost.com/2026/11/01/leapmotor-deliveries-oct-2026/",
-      "sourcePublisher": "CnEVPost",
-      "firstComment": "Source: CnEVPost, Lei Kang, 1 November 2026\nhttps://cnevpost.com/2026/11/01/leapmotor-deliveries-oct-2026/?utm_source=linkedin&utm_medium=organic&utm_campaign=A-OJV-L042",
-      "disclosure": "",
-      "verified": true,
-      "verificationNotes": "Weakest: single trade-press source (CnEVPost) reporting the company announcement; Leapmotor release not opened; \"fourth consecutive month\" read as a fragment. No overseas volume used (snippet only).",
-      "styleGate": [
-        "PASS  OJV-L042.md"
-      ],
-      "photoBrief": "PICK: an EV assembly or components workshop, battery packs, motors or wiring looms on a bench or\nline, or a street with ordinary electric cars charging. Landscape.\nAVOID: any Leapmotor, Stellantis, Opel, Fiat or Peugeot logo or car badge, which would imply a\nrelationship. A Spanish factory exterior, which would imply OJV was there. Faces of workers.\nFALLBACK: text-only is acceptable.",
-      "altText": "Battery packs and wiring looms laid out on a workbench in an electric-vehicle components workshop.",
-      "blockers": [],
-      "draftPath": "library/OJV-L042.md",
-      "charCount": 1199,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    },
-    {
-      "postId": "OJV-L043",
-      "queueNo": 36,
-      "archetype": "A",
-      "archetypeName": "China signal to tour",
-      "ctaTier": "soft",
-      "hookPattern": "contrarian-bet",
-      "expires": "2027-03-06",
-      "copy": "Would you bet against a Chinese brand in Europe's living rooms because you have never seen its advert?\n\nRoborock says it held 45% of Europe's robotic vacuum market in the first half of 2026, with unit sales up 24% on a year earlier. In North America it put its share at 33%.\n\nThose are the company's own figures. The one it attributes to an outside source is broader: IDC ranked it first in the world among robotic vacuum brands in that half, by both units shipped and sales value.\n\nRevenue for the half was RMB10.084 billion, up 27.6%.\n\nRead from a desk in Munich, this is a consumer brand story, and brand stories are supposed to take decades.\n\nIt is a hardware story. A robot vacuum is motors, sensors, batteries, a docking station and software, and every one of those parts has suppliers inside the same Chinese manufacturing base that builds drones, scooters and phones. Iteration speed comes from that base, and you can see it on a factory floor long before it shows up in a market share table.\n\nThe ecosystem is the product, not the company.\n\nIf you want to see this on the ground for yourself, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#ConsumerElectronics #Robotics #China #Hardware",
-      "entities": [
-        "Roborock",
-        "IDC"
-      ],
-      "storyKey": "roborock-h1-2026-europe-45pc-share",
-      "sourceUrl": "https://technode.global/prnasia/roborock-reports-27-6-revenue-growth-in-h1-2026-reinforcing-global-market-leadership/",
-      "sourcePublisher": "Roborock via PRNewswire (TNGlobal repost)",
-      "firstComment": "Source: Roborock, H1 2026 results release (PRNewswire, Berlin), 6 September 2026, via TNGlobal\nhttps://technode.global/prnasia/roborock-reports-27-6-revenue-growth-in-h1-2026-reinforcing-global-market-leadership/?utm_source=linkedin&utm_medium=organic&utm_campaign=A-OJV-L043",
-      "disclosure": "",
-      "verified": true,
-      "verificationNotes": "Weakest: Europe 45% and North America 33% shares are Roborock's own claims with no named data source; copy attributes them to the company. Profit left out because US tariff refunds (snippets: Quartr, smarthomeassistent.de) inflated 2026 profit.",
-      "styleGate": [
-        "PASS  OJV-L043.md"
-      ],
-      "photoBrief": "PICK: a consumer electronics workshop or assembly bench with small motors, sensors, batteries or\ncircuit boards in focus, or a home floor with a generic robot vacuum shot so no logo is readable.\nLandscape.\nAVOID: any Roborock, iRobot, Ecovacs, Dreame or Amazon branding. A retail shelf with readable\nbrands. Faces of strangers.\nFALLBACK: text-only is acceptable.",
-      "altText": "Small electric motors, sensors and circuit boards laid out on an electronics assembly bench.",
-      "blockers": [
-        "Publish by queue position 36 as ordered; expires 2027-03-06."
-      ],
-      "draftPath": "library/OJV-L043.md",
-      "charCount": 1208,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    },
-    {
-      "postId": "OJV-L044",
-      "queueNo": 45,
-      "archetype": "B",
-      "archetypeName": "West into Asia",
-      "ctaTier": "medium",
-      "hookPattern": "promise-to-unpack",
-      "expires": "2028-05-23",
-      "copy": "In 1973 a Japanese retailer licensed an American store format. By 2005 the American company was its subsidiary. Three moves explain it.\n\nIn November 1973 York Seven, later renamed Seven-Eleven Japan, signed a licence and area service contract with The Southland Corporation in the United States. Its first store opened in Tokyo in May 1974.\n\nThe first move was not to run the format as delivered. In 1976 it began integrating suppliers and joint delivery. In 1982 it introduced a point-of-sale system. It had 1,000 stores by November 1980 and 10,000 by August 2003.\n\nThe second was to keep going when the licensor stumbled. In March 1991 it acquired equity in Southland and took part in its management.\n\nThe third was to finish it. In February 2005 7-Eleven, Inc. became a subsidiary of Seven-Eleven Japan, and in November 2005 a fully owned one.\n\nThe unlock was the operating system, not the brand. The licence bought a name. The local team built the logistics and data that made the name work in Japan.\n\nThat is the part of APAC entry we spend most time on: finding the local operator who will rebuild the model for their market, not copy it.\n\nWe have never worked with Seven-Eleven Japan. This is commentary from the outside.\n\nIf you want your APAC go-to-market to look like this, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#MarketEntry #Japan #Retail #Franchising #APAC",
-      "entities": [
-        "Seven-Eleven Japan",
-        "7-Eleven Inc.",
-        "Southland Corporation"
-      ],
-      "storyKey": "seven-eleven-japan-licensee-buys-parent",
-      "sourceUrl": "https://www.sej.co.jp/company/en/history.html",
-      "sourcePublisher": "Seven-Eleven Japan (corporate history)",
-      "firstComment": "Source: Seven-Eleven Japan, corporate history\nhttps://www.sej.co.jp/company/en/history.html?utm_source=linkedin&utm_medium=organic&utm_campaign=B-OJV-L044",
-      "disclosure": "We have never worked with Seven-Eleven Japan. This is commentary from the outside.",
-      "verified": true,
-      "verificationNotes": "Weakest: one undated company-authored history page. \"When the licensor stumbled\" is interpretation not in the source. Royalty rate seen only in a snippet, not used.",
-      "styleGate": [
-        "PASS  OJV-L044.md"
-      ],
-      "photoBrief": "PICK: a convenience store interior or a small neighbourhood shopfront in a Japanese or other Asian\ncity at night, lit shelves and aisles, shot so no store brand or signage is readable. Landscape.\nAVOID: any 7-Eleven, Seven & i, Lawson or FamilyMart logo, colour stripe or uniform, which would\nimply a relationship. Faces of staff or shoppers in focus.\nFALLBACK: text-only is acceptable.",
-      "altText": "The lit aisles of a small convenience store at night, shelves of packaged food and drinks.",
-      "blockers": [],
-      "draftPath": "library/OJV-L044.md",
-      "charCount": 1389,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    },
-    {
-      "postId": "OJV-L045",
-      "queueNo": 44,
-      "archetype": "B",
-      "archetypeName": "West into Asia",
-      "ctaTier": "soft",
-      "hookPattern": "by-design",
-      "expires": "2028-05-23",
-      "copy": "A company that began by renting out dust-control products runs 1,065 Mister Donut shops in Japan. Not by accident, but by design.\n\nIn February 1963 Seiichi Suzuki started a franchise business renting dust-control products. The company became Duskin. In April 1971, in a business alliance with Mister Donut of America, it launched Mister Donut in Japan, with a first shop in Minoh, Osaka.\n\nBy 31 March 2026 it had 1,065 Mister Donut shops in Japan.\n\nThe unlock was the partner, and specifically what the partner already knew how to do. Duskin did not come to doughnuts as a food company. It came as a company that had spent eight years running a franchise network.\n\nThe American side brought a brand and a format. The local side brought the hardest thing to buy in a new market: an operator who already knew how to recruit, train and hold a franchise network together.\n\nDuskin has since signed its own master franchise agreements for Mister Donut in Singapore in 2022, Hong Kong in 2024 and East China in 2026.\n\nThe partner question in APAC is rarely who knows your category. It is who already runs the machine you need.\n\nWe have never worked with Duskin or Mister Donut. This is commentary from the outside.\n\nIf you want your APAC go-to-market to look like this, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#Franchising #Japan #MarketEntry #APAC",
-      "entities": [
-        "Mister Donut",
-        "Duskin"
-      ],
-      "storyKey": "mister-donut-japan-duskin-operator",
-      "sourceUrl": "https://www.duskin.co.jp/english/corp/history/",
-      "sourcePublisher": "Duskin (corporate history and Food Group page)",
-      "firstComment": "Source: Duskin, corporate history and Food Group business page\nhttps://www.duskin.co.jp/english/corp/history/?utm_source=linkedin&utm_medium=organic&utm_campaign=B-OJV-L045",
-      "disclosure": "We have never worked with Duskin or Mister Donut. This is commentary from the outside.",
-      "verified": true,
-      "verificationNotes": "Weakest: Duskin's own undated pages; founder name and 1964 rename came through the fetch summary, so the copy gives neither date nor rename year. Mister Donut's US decline is Wikipedia/snippet only and is not in the copy.",
-      "styleGate": [
-        "PASS  OJV-L045.md"
-      ],
-      "photoBrief": "PICK: a small bakery or caf\u00e9 counter in a Japanese or other Asian city, trays of pastries or\ndoughnuts behind glass, shot so no shop name or logo is readable. Landscape.\nAVOID: any Mister Donut, Duskin, Dunkin' or Krispy Kreme branding, packaging or uniform, which\nwould imply a relationship. Faces of staff or customers in focus.\nFALLBACK: text-only is acceptable.",
-      "altText": "Trays of doughnuts and pastries behind a glass counter in a small caf\u00e9.",
-      "blockers": [
-        "Names Hong Kong and Singapore as markets; Hong Kong also in OJV-L012 (queue 10), 34 positions apart."
-      ],
-      "draftPath": "library/OJV-L045.md",
-      "charCount": 1360,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    },
-    {
-      "postId": "OJV-L046",
-      "queueNo": 42,
-      "archetype": "C",
-      "archetypeName": "Asia into the West",
-      "ctaTier": "medium",
-      "hookPattern": "hard-truth",
-      "expires": "2028-05-23",
-      "copy": "Nobody wants to hear this, but Toyota's own customers were leaving it for Mercedes and BMW.\n\nThe cars were good. The problem was the next car. In Toyota's own words, when its customers upgraded to higher-end cars, they ended up switching to Mercedes or BMWs because no luxury Toyota models were available.\n\nSo what broke was not the product. It was the buyer, a different person at a different stage, and a story that did not reach them.\n\nWhat Toyota changed:\n\n\u2192 The name. In September 1989 it started Lexus as a separate luxury car sales network in the United States.\n\u2192 The list. Only 121 dealers were allowed to sell the franchise in the first year.\n\u2192 The story, told through a problem. When 8,000 LS 400s were recalled over wiring and a brake light, technicians picked up, repaired and returned the cars free of charge within 20 days.\n\nBy 1991, by Lexus's account, it had outsold Mercedes-Benz and BMW to become the best-selling luxury import brand in the US.\n\nThe hard part was the buyer, the pricing and the story. It was never the engineering.\n\nWhen we take an Asian company into a Western market, the first month goes on who signs, what they compare you to and what they need to hear.\n\nNo relationship with Toyota or Lexus. Commentary only.\n\nIf you want your move into the West to look like this, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#GoToMarket #Branding #Automotive #Expansion",
-      "entities": [
-        "Toyota",
-        "Lexus",
-        "Mercedes-Benz",
-        "BMW"
-      ],
-      "storyKey": "lexus-separate-network-1989",
-      "sourceUrl": "https://pressroom.lexus.com/from-origin-to-eminence-a-lexus-retrospective/",
-      "sourcePublisher": "Lexus Pressroom; Toyota 75 Years history",
-      "firstComment": "Source: Lexus Pressroom, \"From Origin to Eminence: A Lexus Retrospective\", 4 September 2019\nhttps://pressroom.lexus.com/from-origin-to-eminence-a-lexus-retrospective/?utm_source=linkedin&utm_medium=organic&utm_campaign=C-OJV-L046",
-      "disclosure": "No relationship with Toyota or Lexus. Commentary only.",
-      "verified": true,
-      "verificationNotes": "Weakest: the 1991 \"outsold Mercedes-Benz and BMW\" claim is Lexus's own retrospective, attributed in the copy; first-year dealer count conflicts elsewhere (81 vs Lexus's 121), only the Lexus figure used and attributed; recall year not on the page so none given.",
-      "styleGate": [
-        "PASS  OJV-L046.md"
-      ],
-      "photoBrief": "PICK: a car dealership forecourt, showroom floor or service bay in a Western city, cars in view\nwith no readable badge or dealer name. Landscape.\nAVOID: any Lexus, Toyota, Mercedes-Benz or BMW logo or badge, which would imply a relationship.\nFaces of staff or customers in focus.\nFALLBACK: text-only is acceptable.",
-      "altText": "A quiet car showroom floor with several saloon cars parked under bright lights.",
-      "blockers": [],
-      "draftPath": "library/OJV-L046.md",
-      "charCount": 1407,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    },
-    {
-      "postId": "OJV-L047",
-      "queueNo": 46,
-      "archetype": "C",
-      "archetypeName": "Asia into the West",
       "ctaTier": "soft",
       "hookPattern": "number-first",
-      "expires": "2028-05-23",
-      "copy": "170. That is how many units American Honda sold in its first six months in the US.\n\nAmerican Honda was set up in Los Angeles in 1959, a year after the Super Cub launched in Japan. The product was not the problem. In Honda's own account, Americans preferred larger models, and only a very small minority of avid fans paid any attention to Honda's motorcycles.\n\nWhat changed was where it was sold, and who it was for.\n\nHonda expanded its retail channels beyond conventional motorcycle dealerships into outdoor outfitters and sports shops. In 1962 it sold over 40,000 units.\n\nThen in 1963 came the campaign with the line people still quote: You Meet the Nicest People on a Honda. The business goal that year was 200,000 Honda 50s.\n\nThe buyer was never the existing motorcycle buyer. It was someone who did not think of themselves as a rider, reached in a shop they already used, with a story that said they belonged.\n\nThat is the pattern in most Asia-to-West moves. The hard part is rarely the product. It is the buyer, the route to them and the story they need to hear.\n\nWe had nothing to do with this one. We just think it is the clearest example around.\n\nIf you want your move into the West to look like this, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#GoToMarket #Branding #Expansion #Japan",
+      "copy": "2.1%. That is how much XPeng's vehicle deliveries grew in the third quarter of 2026. Its revenue grew 19.1%.\n\nThe gap between those two numbers is the story, and it is not really a car story.\n\nFrom a desk in Stuttgart or Detroit, the quarter reads like a carmaker treading water: 118,390 vehicles delivered, barely more than a year earlier, and a net loss that widened to RMB0.87 billion.\n\nRead the rest of the same filing and the company describes itself differently. Turing AI chips. Approval for L4 robotaxi demonstration operations. A next-generation humanoid robot it says is heading for mass production by year-end.\n\nIt also guides fourth-quarter deliveries to 169,000 to 174,000, up roughly 45% to 50%.\n\nNone of that is proof. It does tell you what a Chinese carmaker thinks it is building: a physical AI company that happens to ship cars.\n\nWhat a filing cannot show you is whether the suppliers behind it are moving the same way, with the same chip, sensor and actuator makers serving a car line one quarter and a robot line the next. You see that on factory floors in southern China, not in a 6-K.\n\nThis is commentary, not a view on the stock.\n\nIf you want to see this on the ground for yourself, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#China #DeepTech #Robotics #EV",
       "entities": [
-        "Honda",
-        "American Honda",
-        "Los Angeles"
+        "XPeng"
       ],
-      "storyKey": "honda-super-cub-us-channels-1959-1963",
-      "sourceUrl": "https://global.honda/en/Cub/history/stories/vol3/p2.html",
-      "sourcePublisher": "Honda (Super Cub stories)",
-      "firstComment": "Source: Honda, Super Cub stories, volume 3\nhttps://global.honda/en/Cub/history/stories/vol3/p2.html?utm_source=linkedin&utm_medium=organic&utm_campaign=C-OJV-L047",
-      "disclosure": "We had nothing to do with this one. We just think it is the clearest example around.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001810997/000119312526461897/d182197dex991.htm",
+      "sourcePublisher": "XPeng Inc. via SEC EDGAR (Form 6-K, Exhibit 99.1, 16 November 2026)",
+      "firstComment": "Source: XPeng Q3 2026 results, SEC filing, 16 November 2026: https://www.sec.gov/Archives/edgar/data/0001810997/000119312526461897/d182197dex991.htm?utm_source=linkedin&utm_medium=organic&utm_campaign=A-OJV202649-M",
+      "disclosure": "This is commentary, not a view on the stock.",
       "verified": true,
-      "verificationNotes": "Weakest: one Honda page read as fragments; the 1962 year for \"over 40,000 units\" is inferred from \"the following year\"; the 1963 campaign date came through the fetch summary; 200,000 is a goal and labelled as one.",
-      "styleGate": [
-        "PASS  OJV-L047.md"
+      "verificationNotes": "Read from the SEC exhibit on 26 Nov 2026. Revenue RMB24.28bn up 19.1% YoY; deliveries 118,390 up 2.1% from 116,007; net loss RMB0.87bn vs RMB0.38bn; Turing AI chips, L4 robotaxi demonstration approval and next-gen humanoid robot toward mass production by year-end all quoted from the release; Q4 guidance 169,000 to 174,000 deliveries, about 45.38% to 49.68% YoY (rounded in copy to roughly 45% to 50%). The supplier paragraph contains no numbers and names no supplier. The robotics funding round was left out (secondary only).",
+      "styleGate": [],
+      "image": "",
+      "altText": "Robot arms working on car bodies along a factory assembly line that stretches into the background.",
+      "needsTeamPhoto": true,
+      "photoBrief": "Nothing in the manifest is tagged A. Subject: a car or electronics assembly line with robot arms at work. Setting: factory floor. Framing: line receding so the scale reads, eye level, landscape, no faces, no readable brand or logo. No partner in frame. No XPeng imagery or logo. Or reply text only.",
+      "photoQuery": "robot arms on a car factory assembly line",
+      "whyThisSlot": "Monday awareness, soft. A is not on a Monday streak (W46 A, W47 A, W48 C). Fresh, dated China deep-tech results with checkable numbers in a primary filing; XPeng appears in no weekly, library or posted row. SMIC Q3 2026 was verified first and dropped because SMIC was OJV-202644-M on 26 Oct (90-day entity window). The trek is over, so no trek mention.",
+      "blockers": [
+        "Photo per the brief, or a text-only decision"
       ],
-      "photoBrief": "PICK: a small step-through motorcycle or scooter parked on an ordinary Western street or outside a\nshop, shot so no badge is readable, or an outdoor-gear or sports shop interior. Landscape.\nAVOID: any Honda logo, wing badge or Super Cub branding, which would imply a relationship. Leather\njackets and big touring bikes, which carry the opposite message. Faces of strangers.\nFALLBACK: text-only is acceptable.",
-      "altText": "A small step-through motorcycle parked at the kerb outside a shop on an ordinary street.",
-      "blockers": [],
-      "draftPath": "library/OJV-L047.md",
-      "charCount": 1308,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
+      "draftPath": ".claude/skills/ojv-linkedin/drafts/2026-W49/OJV-202649-M-archetypeA-xpeng-q3-gap.md (written to runs/scheduled-45802143164/drafts/2026-W49/OJV-202649-M-archetypeA-xpeng-q3-gap.md because the session could not write under .claude/)",
+      "charCount": 1295
     },
     {
-      "postId": "OJV-L048",
-      "queueNo": 49,
-      "archetype": "D",
-      "archetypeName": "Rejection to raise",
-      "ctaTier": "soft",
-      "hookPattern": "reframe",
-      "expires": "2028-05-23",
-      "copy": "You can collect eleven nos from venture firms. You cannot learn much about your company from them.\n\nIn 2009 Mixpanel left Y Combinator with $15K and watched half its batch die after demo day. Then, in co-founder Suhail Doshi's own words, 11 firms told them no, 2 wanted to find them a CEO, and 1 VC told him point blank they would fail.\n\nThey were, he wrote, a week away from death.\n\nThe money came from a different list. Max Levchin, the PayPal co-founder, and Michael Birch, the Bebo founder, put in around half a million dollars between them, as reported in February 2010.\n\nThe company on the other side of that cheque was still two founders and an analytics product. What had changed was who was being asked: people who had built consumer web companies themselves.\n\nEleven nos from the wrong list is not information about your company. It is information about your list.\n\nThat is the part of fundraising support we actually do. We cut the list, fix who is on it, and work the warm paths into the rooms where your story already makes sense. We do not promise the yes, because nobody honest can.\n\nWe have never worked with Mixpanel. This is commentary from the outside.\n\nIf you want your investor list to look like this, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#Fundraising #Founders #Startups #VentureCapital",
-      "entities": [
-        "Mixpanel",
-        "Suhail Doshi",
-        "Max Levchin",
-        "Michael Birch"
-      ],
-      "storyKey": "mixpanel-suhail-doshi-11-nos",
-      "sourceUrl": "https://techcrunch.com/2010/02/11/mixpanel-funding-birch-levchin/",
-      "sourcePublisher": "TechCrunch; Suhail Doshi on X via MENAbytes",
-      "firstComment": "Source: Suhail Doshi on X, 16 May 2018, as embedded by MENAbytes; and TechCrunch, Jason Kincaid,\n11 February 2010\nhttps://techcrunch.com/2010/02/11/mixpanel-funding-birch-levchin/?utm_source=linkedin&utm_medium=organic&utm_campaign=D-OJV-L048",
-      "disclosure": "We have never worked with Mixpanel. This is commentary from the outside.",
-      "verified": true,
-      "verificationNotes": "Weakest: the 11-firm count is the founder's own tweet (16 May 2018) but read via the MENAbytes embed, not on X directly (X does not render to the fetch tool); tweet existence and date also confirmed by a research agent via api.fxtwitter.com. Self-report, no conflicting count found. Founder is US-based, not Asia-based.",
-      "styleGate": [
-        "PASS  OJV-L048.md"
-      ],
-      "photoBrief": "PICK: a co-founder in a one-to-one working session with a founder, a notebook or laptop open\nbetween them, or a small workshop table with a founder presenting to two or three people.\nLandscape.\nAVOID: any Mixpanel, Y Combinator or PayPal logo, a legible investor list or deck, a stage or a\ndemo day. Any face that is not a co-founder or someone who has cleared it. Any stock \"rejected\"\nvisual.\nFALLBACK: text-only is acceptable.",
-      "altText": "Two people at a table in a working session, one taking notes while the other talks.",
-      "blockers": [],
-      "draftPath": "library/OJV-L048.md",
-      "charCount": 1330,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    },
-    {
-      "postId": "OJV-L049",
-      "queueNo": 47,
+      "postId": "OJV-202649-W",
+      "day": "Wednesday",
+      "date": "2026-12-02",
+      "slot": "proof",
       "archetype": "C",
       "archetypeName": "Asia into the West",
       "ctaTier": "medium",
-      "hookPattern": "comparative-receipt",
-      "expires": "2028-05-23",
-      "copy": "TCL entered the US TV market in 2014. Five years later it called itself the country's second largest smart TV brand. Here is how:\n\nThe hardware was never the hard part. A Chinese manufacturer could build a good panel. What it could not build quickly was a reason for an American shopper to trust the screen it switched on to.\n\nSo it borrowed one. In 2014 TCL formed a technology partnership with Roku, integrating Roku's smart TV platform into its hardware. Its first American models were TCL Roku TVs.\n\nThe buyer was not being asked to learn an unfamiliar brand. They were buying a TV that ran a platform they already knew, through what TCL called its strong retail alliances.\n\nIn September 2019, citing NPD unit sales for January to July that year, TCL said it was the second largest brand of smart televisions in the US.\n\nThe product was ready in 2014. The story was what needed fixing, and TCL fixed it by standing next to a name the buyer already trusted.\n\nWhen we take an Asian company into a Western market, that is the first question we work on: whose trust does your buyer already have, and how do you stand beside it?\n\nNo relationship with TCL or Roku. Commentary only.\n\nIf you want your move into the West to look like this, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#GoToMarket #ConsumerElectronics #Branding #Expansion",
-      "entities": [
-        "TCL",
-        "Roku",
-        "NPD Group"
-      ],
-      "storyKey": "tcl-roku-tv-us-entry-2014-2019",
-      "sourceUrl": "https://us.tcl.com/blogs/press-releases/tcl-celebrates-its-five-year-anniversary-in-north-america-with-stronger-than-ever-sales-and-a-new-line-of-premium-tvs",
-      "sourcePublisher": "TCL North America (press release)",
-      "firstComment": "Source: TCL North America press release, 9 September 2019\nhttps://us.tcl.com/blogs/press-releases/tcl-celebrates-its-five-year-anniversary-in-north-america-with-stronger-than-ever-sales-and-a-new-line-of-premium-tvs?utm_source=linkedin&utm_medium=organic&utm_campaign=C-OJV-L049",
-      "disclosure": "No relationship with TCL or Roku. Commentary only.",
-      "verified": true,
-      "verificationNotes": "Weakest: all facts from TCL's own 2019 press release; the NPD data behind \"second largest smart TV brand\" was not opened, so the copy attributes the ranking to TCL. What-happened-next (Google TV shift, 7% household share Q1 2025, Sony JV) is snippet-only and kept out of the copy.",
-      "styleGate": [
-        "PASS  OJV-L049.md"
-      ],
-      "photoBrief": "PICK: a living room with a television on, the screen showing a generic home menu or nothing\nlegible, or a consumer electronics aisle with a wall of TVs shot so no brand is readable.\nLandscape.\nAVOID: any TCL, Roku, Google TV, Samsung or other brand logo, on the set or on screen, which would\nimply a relationship. Faces of strangers.\nFALLBACK: text-only is acceptable.",
-      "altText": "A television on a living-room wall, its screen showing a menu of app tiles.",
-      "blockers": [],
-      "draftPath": "library/OJV-L049.md",
-      "charCount": 1348,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    },
-    {
-      "postId": "OJV-L050",
-      "queueNo": 48,
-      "archetype": "F2",
-      "archetypeName": "Situation to solved (diagnostic)",
-      "ctaTier": "hard",
       "hookPattern": "contrarian-bet",
-      "expires": "none",
-      "copy": "Would you bet against an Asian founder's US raise because the first twenty American funds passed?\n\nGive us an hour with a founder raising from Asia into the US and we can usually tell whether the problem is the company or the list.\n\nWe start with four things:\n\n\u2192 Who is on the list\n\u2192 What they last funded\n\u2192 Who makes the intro\n\u2192 What the deck explains\n\nThen we look at what is underneath them.\n\nHave the funds on your list ever backed a company run from outside the US, or only ones that moved first?\n\nIs the person introducing you someone those partners hear from often, or a name they have to look up?\n\nDo the first three slides explain your home market to a room that has never been there?\n\nAre you presenting your Asian traction as proof, or apologising for it?\n\nFrom the inside, twenty passes reads as a verdict on the company. Usually it is a verdict on the match: funds that do not invest across a border, reached through paths they do not trust.\n\nWe shorten the list and fix the paths into it. The investors still decide.\n\nIf you are an Asian founder raising in the US and the passes are piling up, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#Fundraising #Founders #VentureCapital #APAC",
-      "entities": [],
-      "storyKey": "none-diagnostic-fundraising-asian-founder-us",
-      "sourceUrl": "",
-      "sourcePublisher": "",
-      "firstComment": "None. This post has no outbound source link.\n\n`TODO(config: booking link)`: the run config for tranche-sched-45157204056 left the archetype F\nbooking link empty. SKILL.md's config table says F no longer needs one, and no earlier F2 post\n(L001, L007, L011, L030, L039, L040) has a slot for one, so the copy above stays paste-ready. If\nNaman wants one, it goes on its own line directly above the \"If you are ...\" ask, in every F2\npost at once.",
-      "disclosure": "",
+      "copy": "Would you bet against a Filipino chicken chain in America because Americans already have plenty of fried chicken?\n\nJollibee's US business did nearly $390 million of sales in 2025, up 17%, with about 80 locations open, per Nation's Restaurant News.\n\nThe company says local customers make up 60% of its US patronage. This is not a brand living off the diaspora.\n\nThe obvious way into a market that crowded was to look like the incumbents. Jollibee went the other way.\n\n\"We do not try to succeed by becoming a copy of another chicken brand,\" its global CMO, David Beal, told NRN. He named what it leads on instead: the taste and quality of Chickenjoy, and good value.\n\nSo the US menu still carries Chickenjoy, Jolly Spaghetti and Peach Mango Pie, with chicken burgers, tenders and nuggets added alongside.\n\nThe product was never the hard part. The story was. A brand built for people who grew up with it had to give everyone else a reason to walk in, and \"a version of what you already eat\" is not a reason.\n\nThat is the pattern in most Asia-to-West moves we see. The buyer, the price and the story have to be rebuilt for people who never knew you at home.\n\nRebuilding those three is what our GTM advisory is for.\n\nWe have never worked with Jollibee. This is commentary from the outside.\n\nIf you want your move into the West to look like this, work with us.\n\nDM us, or write to us at hello@oj.ventures\n\n#GTM #Expansion #FoodAndBeverage #APAC",
+      "entities": [
+        "Jollibee",
+        "David Beal"
+      ],
+      "sourceUrl": "https://www.nrn.com/quick-service/jollibee-embraces-differentiation-over-imitation-in-u-s-market-push",
+      "sourcePublisher": "Nation's Restaurant News (Alicia Kelso, 29 September 2026)",
+      "firstComment": "Source: Nation's Restaurant News, Alicia Kelso, 29 September 2026: https://www.nrn.com/quick-service/jollibee-embraces-differentiation-over-imitation-in-u-s-market-push?utm_source=linkedin&utm_medium=organic&utm_campaign=C-OJV202649-W",
+      "disclosure": "We have never worked with Jollibee. This is commentary from the outside.",
       "verified": true,
-      "verificationNotes": "No external fact. The four diagnostic items are drafted from the archetype D method and need Naman to confirm they match the real fundraising diagnostic.",
-      "styleGate": [
-        "PASS  OJV-L050.md"
-      ],
-      "photoBrief": "PICK: one of the co-founders across a table from one founder, a laptop open between them with a\nlist or spreadsheet on screen that is not legible. Working posture, natural light. Landscape.\nAVOID: any legible investor name, fund logo or pitch-deck slide. A stage, a demo day or a pitch\ncompetition. Any face that is not a co-founder or someone who has cleared it.\nFALLBACK: text-only is acceptable.\n\nWHY THIS BRIEF: the post is about the list and the paths into it, not the pitch, so the image\nshould show the list being worked on rather than a founder presenting.",
-      "altText": "Two people at a table reviewing a spreadsheet on a laptop, one of them pointing at the screen.",
+      "verificationNotes": "Read from NRN on 26 Nov 2026. 2025 US sales nearly $390m, up 17%, 'with just 80 locations open'; local customers 60% of US patronage; Beal quotes 'We do not try to succeed by becoming a copy of another chicken brand' and 'the taste and quality of Chickenjoy, good value'; menu items as listed. Figures are trade press relaying company statements, not a JFC filing (JFC releases 403). Average unit volume omitted because sources conflict ($5m vs $4.5m); IPO plan omitted.",
+      "styleGate": [],
+      "image": "",
+      "altText": "A plate of fried chicken beside a small dish of spaghetti on a restaurant table.",
+      "needsTeamPhoto": true,
+      "photoBrief": "Nothing in the manifest fits: stage-bodw.jpg and forbes-summit.jpg carry third-party logos, mic.jpg (11 Nov) and studio-blazer.jpg (18 Nov) are inside the 60-day lockout, session.jpg needs consent. Subject: fried chicken with a side of spaghetti. Setting: a restaurant table. Framing: slight angle, warm light, landscape, no faces, nothing branded in frame. No partner in frame. No Jollibee logo or mascot. Or reply text only.",
+      "photoQuery": "plate of fried chicken and spaghetti on a restaurant table",
+      "whyThisSlot": "Wednesday proof, medium. D is coldest but no D lead on file has a verifiable rejection count. Every B candidate on file sits in Japan, Korea, India or China, all inside the 90-day entity window. C ran last Monday, not last Wednesday, so there is no slot streak. NRN supplies the mechanism (differentiation, not imitation) that earlier runs said this reserve lacked. Lexus was verified and dropped because library post OJV-L046 already tells it.",
       "blockers": [
-        "Naman to confirm the four diagnostic items.",
-        "TODO(config: booking link) recorded in the draft First comment block, not the paste copy."
+        "Photo per the brief, or a text-only decision"
       ],
-      "draftPath": "library/OJV-L050.md",
-      "charCount": 1211,
-      "needsTeamPhoto": false,
-      "photoQuery": "",
-      "image": ""
-    }
-  ],
-  "droppedCandidates": [
-    {
-      "storyKey": "stitch-fix-katrina-lake-50-nos",
-      "archetype": "D",
-      "why": "DROPPED. Count is her own words but hedged (\"probably 50\", GMA, 20 Dec 2019) and does not say which round the nos preceded; Series A $4.75m (TechCrunch, 28 Feb 2013) verified, but no source documents what changed. A D post would have to invent the middle. Not an Asian founder."
-    },
-    {
-      "storyKey": "ofbusiness-asish-mohapatra-73",
-      "archetype": "D",
-      "why": "DROPPED. \"73 times\" is Forbes India narration and a Business Today headline, not his words; the round the rejections preceded is unclear (Matrix seed). Revisit only with his own words on video."
-    },
-    {
-      "storyKey": "pandora-westergren-rejections",
-      "archetype": "D",
-      "why": "DROPPED. Conflicting counts: 348 (Berklee) vs 350 (SmartCompany) vs 300. Cut, not averaged."
-    },
-    {
-      "storyKey": "robinhood-tenev-75-rejections",
-      "archetype": "D",
-      "why": "DROPPED. About 75 (his estimate, Business Insider) vs close to 100 (early investor). Cut."
-    },
-    {
-      "storyKey": "hotmail-sabeer-bhatia-rejections",
-      "archetype": "D",
-      "why": "DROPPED. 18, 19, 20 and more than 20 across sources. Cut."
-    },
-    {
-      "storyKey": "excelan-kanwal-rekhi-rejections",
-      "archetype": "D",
-      "why": "DROPPED. Nearly 50 vs approximately 100. Cut."
-    },
-    {
-      "storyKey": "cisco-sandy-lerner-rejections",
-      "archetype": "D",
-      "why": "DROPPED. 75, 76 and 77 in informal sources. Cut."
-    },
-    {
-      "storyKey": "amazon-bezos-early-investors",
-      "archetype": "D",
-      "why": "DROPPED. 60 meetings with 22 investors vs about 20 investors; \"40 nos\" is Fortune arithmetic. Cut."
-    },
-    {
-      "storyKey": "iproperty-patrick-grove-74",
-      "archetype": "D",
-      "why": "DROPPED. \"Rejected 74 times\" only in narration on a blog repost; the fetched Star page lacked it; a speaker bio says met 74 investors."
-    },
-    {
-      "storyKey": "d-no-count-bundle-nov-2026",
-      "archetype": "D",
-      "why": "DROPPED. No documented investor-rejection count for Linktree, Xendit, Kopi Kenangan, Bira 91, Ather, Culture Amp, Employment Hero, SafetyCulture, Nium, Freecharge, Lalamove, Druva, Zepto, Chargebee, Webflow, Warby Parker, Rent the Runway, Coinbase, Revolut, Replit, Gusto, Gumroad, Instamojo, PolicyBazaar, redBus, MakeMyTrip, BookMyShow, Pixxel, Zola; OYO and Walker & Co give percentages only."
-    },
-    {
-      "storyKey": "carlsberg-china-big-city",
-      "archetype": "B",
-      "why": "UNUSED, unverified by drafter. Strong mechanism (local power brands Wusu, Chongqing, Dali; Big City strategy 9 to 99 cities) per a research agent reading the CMD deck, but the drafter could not extract the PDF text in CI, so no number was read first-hand. Also: Asia beer volume -7.9% in Q3 2026 \"mainly due to China\" (Vinetur, 30 Oct 2026). Retry with PDF tools and the Q3 2026 trading statement."
-    },
-    {
-      "storyKey": "diageo-usl-premium-pivot",
-      "archetype": "B",
-      "why": "UNUSED. Control via 25.02% stake (Shanken, 2013); P&A 47% FY15 to 67% FY19 (Outlook Business, 2019); 93.5% H1 FY27 is not comparable after a brandy reclassification. Held back for slot count; good later candidate if the series stops at FY19."
-    },
-    {
-      "storyKey": "salesforce-japan-sunbridge-jv",
-      "archetype": "B",
-      "why": "DROPPED. Only traction figure is a 2010 \"largest revenue contributor in Asia Pacific\" claim; Japan Post user count 403."
-    },
-    {
-      "storyKey": "toys-r-us-japan-large-store-law",
-      "archetype": "B",
-      "why": "UNUSED. Only works as a rise-and-exit post: Kyodo, 29 Sep 2026, says Don Quijote operator to acquire the ~150-store business after recurring losses. Possible later post on regulatory sequencing that won entry and lost the market."
-    },
-    {
-      "storyKey": "heineken-vietnam",
-      "archetype": "B",
-      "why": "DROPPED. Share figures only Statista/GlobalData snippets."
-    },
-    {
-      "storyKey": "danone-aqua-indonesia",
-      "archetype": "B",
-      "why": "DROPPED. 2001 release 403; no share percentage from Danone."
-    },
-    {
-      "storyKey": "royal-enfield-650-uk",
-      "archetype": "C",
-      "why": "UNUSED. UK best-seller claims are company-only with no unit numbers (RideApart snippet: 196 units in June 2020); price from Rushlane trade press. TCL used instead."
-    },
-    {
-      "storyKey": "xiaomi-europe-5pct-margin",
-      "archetype": "C",
-      "why": "DROPPED on what-happened-next: Omdia Q1 2026 (snippet) Xiaomi Europe -15%, ASP +21%; 5% margin pledge is global, not European."
-    },
-    {
-      "storyKey": "nintendo-nes-us-1985",
-      "archetype": "C",
-      "why": "DROPPED. Mechanism (R.O.B., retailer buy-back) only on Wikipedia and fan sites; Kotaku 404."
-    },
-    {
-      "storyKey": "tata-jlr",
-      "archetype": "C",
-      "why": "DROPPED on what-happened-next: FY26 JLR revenue reportedly -20.9% after the 2025 cyberattack (snippet)."
-    },
-    {
-      "storyKey": "genshin-impact-mihoyo-west",
-      "archetype": "C",
-      "why": "DROPPED. Mechanism (gacha) led to a $20M FTC settlement in January 2025 (snippet); undercuts the spine."
-    },
-    {
-      "storyKey": "hisense-sponsorship-uk",
-      "archetype": "C",
-      "why": "DROPPED. Only Western traction figure company-sourced and page did not load."
-    },
-    {
-      "storyKey": "infosys-us",
-      "archetype": "C",
-      "why": "DROPPED. PDF 403; North America share snippet only; 2026 AI and H-1B pressure undercut the mechanism."
-    },
-    {
-      "storyKey": "xpeng-q3-2026-robotics",
-      "archetype": "A",
-      "why": "UNUSED. Q3 2026 revenue RMB24.28bn +19.1%, net loss RMB0.87bn (SEC 6-K, 16 Nov 2026); robotics raise (US$900m at US$6.3bn) only in 24/7 Wall St secondary. Needs the primary for the raise. Expires ~May 2027."
-    },
-    {
-      "storyKey": "moore-threads-q3-2026-first-profit",
-      "archetype": "A",
-      "why": "DROPPED. Q3 2026 revenue 1.552bn yuan and 49.26m profit only in aggregators (RootData, AI Chat Daily); SSE filing not opened; \"first profitable quarter\" is inference."
-    },
-    {
-      "storyKey": "sungrow-h1-2026-storage-half",
-      "archetype": "A",
-      "why": "UNUSED. Storage 50% of H1 2026 revenue as total fell 28.99% (EnergyTrend). Decline story; overlaps the energy-storage theme of OJV-L023. Expires ~Feb 2027."
-    },
-    {
-      "storyKey": "landspace-zhuque3-booster-2026",
-      "archetype": "A",
-      "why": "DROPPED. No checkable number; sources disagree on first vs second booster recovery."
-    },
-    {
-      "storyKey": "ehang-q3-2026-deliveries",
-      "archetype": "A",
-      "why": "STILL NOT USABLE. Q3 2026 results not found by 23 Nov 2026."
+      "draftPath": ".claude/skills/ojv-linkedin/drafts/2026-W49/OJV-202649-W-archetypeC-jollibee-us.md (written to runs/scheduled-45802143164/drafts/2026-W49/OJV-202649-W-archetypeC-jollibee-us.md because the session could not write under .claude/)",
+      "charCount": 1438
     }
   ],
   "rotation": {
-    "blockedHookPatterns": [],
+    "blockedArchetypes": [
+      "F (Friday slot: F2 ran the W47 and W48 Fridays, so a third would be 3 weeks running)",
+      "E (not a rotation block: no OJV news supplied, so no valid input)"
+    ],
     "blockedEntities": [
-      "100Unicorns",
-      "7-Eleven Inc.",
-      "AbbVie",
-      "AgiBot",
-      "Airbnb",
-      "Ajinomoto",
-      "Amazon",
-      "American Honda",
-      "Anker Innovations",
-      "Ant Financial",
-      "Apple",
-      "APR",
-      "Asics",
-      "AstraZeneca",
-      "Beijing",
-      "Best Buy",
-      "Bibigo",
-      "BMW",
-      "Boyu Capital",
-      "Brian Chesky",
-      "BYD",
-      "CAAM",
-      "Cambricon",
-      "Canva",
-      "Carlyle",
-      "CATL",
-      "China biotech out-licensing",
-      "CITIC",
-      "CJ CheilJedang",
-      "Coca-Cola",
-      "Costco",
-      "Counterpoint Research",
-      "CSPC",
-      "Debrecen",
-      "Disney",
-      "Domino's Pizza",
-      "Duskin",
-      "E-Mart",
-      "Fast Retailing",
-      "Flipkart",
-      "Fukuoka",
-      "GoPro",
-      "Guangzhou",
-      "Hesai Group",
-      "Hinomaru Kotsu",
-      "Homeplus",
-      "Honda",
-      "Hong Kong",
-      "Hungary",
-      "Hyundai",
-      "Hyundai Motor America",
-      "IBM",
-      "IDC",
-      "IFR",
-      "IKEA",
-      "India",
-      "Insta360",
-      "James Quincey",
-      "Jubilant FoodWorks",
-      "Kathryn Minshew",
-      "KFC",
-      "Kikkoman",
-      "Kylaq",
-      "Labubu",
-      "Leapmotor",
-      "Lenovo",
-      "Lexus",
-      "Los Angeles",
-      "Maggi",
-      "Max Levchin",
-      "McDonald's",
-      "Medicube",
-      "Melanie Perkins",
-      "Mercedes-Benz",
-      "Michael Birch",
-      "MIIT",
-      "MINISO",
-      "Mister Donut",
-      "Mixpanel",
-      "Mumbai",
-      "Nestl\u00e9",
-      "Netflix",
-      "Notion",
-      "NPD Group",
-      "Perth",
-      "Pony.ai",
-      "Pop Mart",
-      "Primavera Capital",
-      "Pune",
-      "Ramesh Chauhan",
-      "RemeGen",
-      "Roborock",
-      "Roku",
-      "San Francisco",
-      "Sanrio",
-      "Schwan's Company",
-      "Seven-Eleven Japan",
+      "Unitree",
       "Shanghai",
       "Shenzhen",
-      "Snapdeal",
-      "Southland Corporation",
-      "Starbucks",
-      "Stellantis",
-      "Suhail Doshi",
-      "Target",
-      "TCL",
-      "Tesla",
-      "The Muse",
-      "Thums Up",
-      "TikTok Shop",
-      "Tim Cook",
-      "Toyota",
-      "Uber",
-      "UBTECH",
-      "Ukhi",
-      "Ulta Beauty",
-      "Uni-President",
-      "Uniqlo",
-      "Unitree",
-      "Venture Catalysts",
-      "Vishal Vivek",
-      "Walker S2",
-      "Walmart",
-      "Walworth",
-      "WeRide",
+      "Notion",
+      "Japan",
+      "Canva",
+      "Melanie Perkins",
+      "Perth",
+      "SMIC",
+      "Omoda",
+      "Jaecoo",
+      "Chery",
+      "UK",
+      "Costco",
+      "Korea",
+      "Homeplus",
+      "E-Mart",
+      "Asics",
+      "Europe",
+      "Cambricon",
+      "Beijing",
+      "McDonald's",
+      "CITIC",
+      "Carlyle",
+      "China",
+      "National Bureau of Statistics of China",
+      "industrial robots",
+      "Lenovo",
+      "IBM",
+      "Purchase New York",
+      "Ajinomoto",
       "Windsor Quality",
-      "WIPO",
-      "Y Combinator",
-      "Yum China",
-      "Yum! Brands",
-      "Zaragoza",
-      "\u0160koda"
+      "\u0160koda",
+      "Kylaq",
+      "India",
+      "Pune"
     ],
-    "usedF2Pairs": [
-      "GTM advisory x company entering APAC (OJV-L001)",
-      "Fundraising support x mid-raise founder (OJV-L007)",
-      "Lead generation x no local team (OJV-L011)",
-      "GTM advisory x hardware (OJV-L030)",
-      "OJV Educate exec tours x corporate strategy teams (OJV-L039)",
-      "Lead generation x founder-led sales (OJV-L040)",
-      "Fundraising support x Asian founder raising in the US (OJV-L050, new)",
-      "Weekly run, not library: GTM advisory x Asian company moving into Western markets (OJV-202647-F); GTM advisory x company selling into APAC through a distributor (OJV-202648-F)"
+    "blockedHookPatterns": [
+      "comparative-receipt",
+      "by-design",
+      "time-boxed-claim",
+      "hard-truth",
+      "local-claim-broken",
+      "reframe"
     ]
   },
   "needsFromAuthor": [
-    ".claude/ was not writable in this CI session (Write tool and Bash both denied), as in tranche 3. All output is in runs/tranche-sched-45157204056/: copy library/OJV-L*.md, library/paste/*.txt and library/QUEUE.csv over .claude/skills/ojv-linkedin/library/, and append tracker-rows/content-calendar.append.csv (10 rows) and tracker-rows/news-seen.append.csv (38 rows) to data/. public/queue.html is already regenerated from the mirror.",
-    "Booking link for archetype F was empty in the run config. TODO(config: booking link) is recorded in the First comment block of OJV-L050, not in the paste copy, following the tranche-4 precedent (SKILL.md says F needs no link and no earlier F2 has a slot). If F2 posts should carry a link, it goes on its own line directly above the \"If you are ...\" ask in all seven.",
-    "Naman to confirm the four diagnostic items in OJV-L050 (who is on the list, what they last funded, who makes the intro, what the deck explains).",
-    "Archetype D decision (batch-library.md honest limit 6) is still open: this tranche verified 1 of 13 D candidates (Mixpanel, US-based founder). The library holds 4 D posts against a plan of 16, and none of the 4 has an Asia-based founder. Decide: cut D to about 8, or explicitly widen the trigger.",
-    "This was tranche 5, still with no performance data (data/posted-log.csv has no rows). batch-library.md asks for the numbers before tranche 4; please supply them before tranche 6.",
-    "OJV-L010 (queue 1) expires 2026-12-31 and OJV-L022/L021 (queue 11 and 15) expire 2027-02-18. Publishing needs to start by early December 2026 at three a week for the queue order to beat every expiry; OJV-L043 (queue 36) expires 2027-03-06.",
-    "Weekly-run tracker rows in runs/scheduled-39738926451 to -44501126740 tracker-rows/ appear not to be appended to data/ yet; their entities were respected by hand.",
-    "Approver review (Naman) of all ten posts before any is scheduled."
+    "FRIDAY 4 DEC IS EMPTY, so this week has no hard CTA. E needs OJV news and none was supplied. F would be the third F2 Friday running (W47, W48). The trek is over, so a hard-CTA A is out. Tell us what OJV actually did this month (an event, workshop, portfolio move, partner on stage or judging, or a trek recap), with a photo, so an E post can run.",
+    "Held F2 for Friday 11 Dec: runs/scheduled-45802143164/held/OJV-202650-F-archetypeF2-intro-diagnostic.md (Super-Connector introductions diagnostic, passes the style gate). Before it runs, Naman confirms the four diagnostic areas (who, why they would take the call, the ask, what happens after) and a team photo is supplied: Naman across a small table from a founder, a short handwritten list between them, nothing legible, eye level, landscape. Text-only is acceptable. Use an E post instead if one arrives.",
+    "PHOTO NEEDED for OJV-202649-M (A, Monday 30 Nov): robot arms on a car or electronics assembly line, no logos, no faces, landscape. Licence-free stock is acceptable. Or reply text only.",
+    "PHOTO NEEDED for OJV-202649-W (C, Wednesday 2 Dec): fried chicken with a side of spaghetti on a restaurant table, nothing branded, no faces. Licence-free stock is acceptable. Or reply text only.",
+    "WRITE ACCESS: this CI session again could not write under .claude/skills/ (sixth week running). The W49 drafts, SCHEDULE.md and paste files are in runs/scheduled-45802143164/drafts/2026-W49/, and tracker rows to append are in runs/scheduled-45802143164/tracker-rows/. The W44 to W48 rows are also still unappended, so the on-disk rotation check is blind to everything after W37. It reported 0 recent entities and preferred C, E and F. This run applied the W44 to W48 rows by hand. Grant write access, or append the rows by hand, oldest week first.",
+    "Rotation script, for whoever maintains it: it stores F2 under a different label from F, and it blocks a slot streak only after three weeks have already run, one week later than the SKILL.md rule. Fix the script, never the draft.",
+    "Decide the next flagship offer. The China Tech Trek (13 to 17 Oct 2026) is over but is still the configured flagship. Fill in the ContraVC published source if another trek is planned.",
+    "Config: the DM keyword is TODO (config: DM keyword), so no post uses one. The enquiry destination was overridden to TODO (config: enquiry destination) for this run. Both posts still close with the fixed 'DM us, or write to us at hello@oj.ventures' line that the mandatory close and the style gate require. Confirm that address.",
+    "Image library: both clean partner shots are locked until January, and nothing is tagged A, E or F. Run image intake on trek, factory and working-session photos once a raw image folder path is configured."
   ],
-  "notes": "Ten of ten written, OJV-L041 to OJV-L050: A 3 (L041 WeRide Q3 2026 overseas revenue, L042 Leapmotor October 2026 and Stellantis, L043 Roborock H1 2026 Europe share), B 2 (L044 Seven-Eleven Japan licence to parent, L045 Mister Donut via Duskin), C 3 (L046 Lexus 1989, L047 Honda Super Cub US 1959-1963, L049 TCL and Roku), D 1 (L048 Mixpanel, 11 firms said no), F2 1 (L050 fundraising support x Asian founder raising in the US). D was capped at 4; only 1 of 13 candidates passed (conflicting counts, counts in narration only, or no count), so the slack went to B and C; Carlsberg China was cut from B because the drafter could not read the PDF deck in CI, and TCL (C) took the slot. E and F1 were not attempted because they cannot be batched. Sourcing by four parallel research agents; every load-bearing quote was then re-fetched by the drafter from the primary or named source. QUEUE.csv rewritten for all 49 live posts: positions 1-35 unchanged, L043 inserted at 36 to beat its 2027-03-06 expiry, the rest appended; validated by script for archetype (max 2 in 5), hook pattern (none twice in 6), entity (none shared within 20) and hard-CTA spacing (hard posts at 8, 14, 21, 26, 31, 37, 48), plus a 3-a-week expiry check from 30 November 2026. All 50 library drafts (including killed L002) pass the style gate. Because .claude/ was not writable, all library and tracker output is mirrored in runs/tranche-sched-45157204056/ (see tracker-rows/README.txt); public/queue.html was regenerated from that mirror. Image intake skipped: no raw image folder in CI. Nothing was committed, scheduled or published.",
-  "generatedAt": "2026-11-23T10:52:58Z",
-  "workflowRunUrl": ""
+  "notes": "Two posts, not three. The on-disk rotation check saw only W37. The W44 to W48 tracker rows left in runs/ were applied by hand: 36 entities and 6 hook patterns blocked, and a third F2 Friday blocked. Monday A (XPeng Q3 2026, SEC 6-K) and Wednesday C (Jollibee US, NRN 29 Sep 2026) are drafted, verified against the source, and pass the style gate. Sources go in the first comment, UTM tagged. Friday is empty; a gated F2 is held for 11 Dec. Verified but dropped: SMIC Q3 2026 (entity cooldown) and Lexus 1989 (already library OJV-L046). No library image was assigned, so the manifest is unchanged. No image intake ran (no raw folder in CI). Nothing was published, scheduled or committed.",
+  "generatedAt": "2026-11-26T10:41:18Z",
+  "workflowRunUrl": "https://github.com/socialballerina/ojvlinkedinpostingskill/actions/runs/45802143164"
 }
