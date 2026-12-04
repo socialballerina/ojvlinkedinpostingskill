@@ -1,6 +1,7 @@
 {
   "runId": "scheduled-47255138092",
-  "state": "running",
-  "startedAt": "2026-12-04T02:54:21Z",
+  "state": "failed",
+  "finishedAt": "2026-12-04T03:24:30Z",
+  "error": "The run finished without writing result.json (Claude step: cancelled). Open the workflow log.",
   "workflowRunUrl": "https://github.com/socialballerina/ojvlinkedinpostingskill/actions/runs/47255138092"
 }
