@@ -1,6 +1,7 @@
 {
   "runId": "tranche-sched-47808438359",
-  "state": "running",
-  "startedAt": "2026-12-07T11:16:37Z",
+  "state": "done",
+  "finishedAt": "2026-12-07T11:38:00Z",
+  "posts": 10,
   "workflowRunUrl": ""
 }

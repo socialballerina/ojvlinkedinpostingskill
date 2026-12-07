@@ -10,7 +10,7 @@ expires: 2028-05-09
 expiry_note: Store count and shares are dated to the Korea Herald's August 2026 report and the 2024 and 2025 figures in it. Durable.
 status: library
 voice: company-page
-queue_no: 39
+queue_no: 40
 ---
 
 ## Copy

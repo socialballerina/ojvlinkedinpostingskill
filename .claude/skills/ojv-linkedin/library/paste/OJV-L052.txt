@@ -1,0 +1,23 @@
+RMB50.5 billion. That is what Alibaba spent on capital expenditure in the September 2026 quarter, 60% more than a year earlier.
+
+It is not a cloud story. It is a story about who rents the compute.
+
+Alibaba's own results release says what drove it:
+
+→ AI Cloud and Compute Services revenue of RMB61.0 billion, up 53%
+→ Revenue from external customers up 64%
+→ AI-related product revenue of RMB17.9 billion, a thirteenth straight quarter of triple-digit growth
+
+The customers it named were not only AI labs. They were internet, automotive, embodied AI, financial services and biotech companies.
+
+Read from a desk in London, this looks like one more hyperscaler arms race. The more useful reading is that China's robotics, EV and biotech companies now buy training and inference capacity as a utility, from a domestic supplier that also designs its own chips through T-Head.
+
+That is the part a results table cannot show you: which of those companies are building on it, how fast, and what they would not have attempted without it.
+
+The ecosystem is the product, not the company.
+
+If you want to see this on the ground for yourself, work with us.
+
+DM us, or write to us at hello@oj.ventures
+
+#ArtificialIntelligence #CloudComputing #DeepTech #China

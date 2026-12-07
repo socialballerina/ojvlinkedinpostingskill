@@ -10,7 +10,7 @@ expires: 2028-05-09
 expiry_note: Historical arc to 2022. Written in the past tense with dates. Recheck only if Thums Up loses its lead or Coca-Cola sells it.
 status: library
 voice: company-page
-queue_no: 38
+queue_no: 39
 ---
 
 ## Copy

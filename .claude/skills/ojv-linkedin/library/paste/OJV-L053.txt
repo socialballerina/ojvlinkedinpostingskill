@@ -1,0 +1,23 @@
+Mature-node chips are supposed to be the oversupplied end of the industry. Hua Hong's fabs ran at 102.9% in the third quarter of 2026.
+
+That is not a chip story. It is a demand story about everything that runs on cheap, reliable chips.
+
+From Hua Hong's own results release, November 2026:
+
+→ Revenue of US$987.1 million, up 19.9% on a year earlier, including the newly consolidated Huali fab
+→ Gross margin of 24.6%, up 7.6 points
+→ Revenue from Europe up 104.3%, and from North America up 75.1%
+
+It named the products in tight supply: microcontrollers, flash memory, power management and power discrete chips. Its chairman expected "the pattern of rising volume and prices to continue for some time."
+
+Read from a desk in London, Chinese mature-node capacity sounds like a glut waiting to happen. This filing shows full fabs, rising prices, and Western revenue growing far faster than Chinese revenue, from a smaller base.
+
+The chips inside a motor controller, a charger or a battery pack never make the headline. They are a large part of why a hardware supply chain can quote you a lead time at all.
+
+The ecosystem is the product, not the company.
+
+If you want to see this on the ground for yourself, work with us.
+
+DM us, or write to us at hello@oj.ventures
+
+#Semiconductors #SupplyChain #DeepTech #China
