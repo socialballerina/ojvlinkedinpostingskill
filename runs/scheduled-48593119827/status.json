@@ -1,6 +1,7 @@
 {
   "runId": "scheduled-48593119827",
-  "state": "running",
-  "startedAt": "2026-12-10T16:28:21Z",
+  "state": "done",
+  "finishedAt": "2026-12-10T16:38:13Z",
+  "posts": 3,
   "workflowRunUrl": "https://github.com/socialballerina/ojvlinkedinpostingskill/actions/runs/48593119827"
 }
