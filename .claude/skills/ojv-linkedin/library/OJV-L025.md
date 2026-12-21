@@ -10,7 +10,7 @@ expires: 2028-04-26
 expiry_note: Dated to 2023 store openings, the October 2025 earnings call, the February 2026 sixth store and the FY26 export figure. Recheck the store count and Apple's India commentary before posting after mid-2027.
 status: library
 voice: company-page
-queue_no: 30
+queue_no: 36
 ---
 
 ## Copy

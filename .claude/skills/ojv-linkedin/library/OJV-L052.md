@@ -10,7 +10,7 @@ expires: 2027-05-19
 expiry_note: Source is Alibaba's September-quarter 2026 results (19 November 2026). The December-quarter results (around February 2027) will be newer but do not make these figures wrong; the six-month rule sets the expiry.
 status: library
 voice: company-page
-queue_no: 59
+queue_no: 57
 ---
 
 ## Copy

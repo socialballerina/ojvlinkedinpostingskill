@@ -10,7 +10,7 @@ expires: 2027-05-25
 expiry_note: Source is RoboSense's third-quarter 2026 HKEX announcement (25 November 2026). Durable to the expiry; the provision is a closed-quarter figure.
 status: library
 voice: company-page
-queue_no: 56
+queue_no: 64
 ---
 
 ## Copy

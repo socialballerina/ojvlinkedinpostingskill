@@ -10,7 +10,7 @@ expires: 2028-05-23
 expiry_note: Completed history, 1959 to 1963, from Honda's own history pages. Durable.
 status: library
 voice: company-page
-queue_no: 46
+queue_no: 45
 ---
 
 ## Copy

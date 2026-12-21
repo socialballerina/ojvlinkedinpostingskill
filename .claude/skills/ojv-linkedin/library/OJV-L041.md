@@ -10,7 +10,7 @@ expires: 2027-05-20
 expiry_note: Q3 2026 results, released 20 November 2026. Superseded by Q4 2026 results, expected around March 2027; six-month shelf life from the source date.
 status: library
 voice: company-page
-queue_no: 41
+queue_no: 42
 ---
 
 ## Copy

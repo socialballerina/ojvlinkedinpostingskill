@@ -10,7 +10,7 @@ expires: 2028-05-23
 expiry_note: Completed history, 1973 to 2005, from the company's own history page. Durable; re-read if Seven-Eleven Japan restructures its ownership of 7-Eleven, Inc. again.
 status: library
 voice: company-page
-queue_no: 45
+queue_no: 47
 ---
 
 ## Copy

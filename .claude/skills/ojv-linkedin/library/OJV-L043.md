@@ -10,7 +10,7 @@ expires: 2027-03-06
 expiry_note: H1 2026 figures released 6 September 2026. Superseded by full-year 2026 results, expected around March 2027; six-month shelf life from the source date.
 status: library
 voice: company-page
-queue_no: 36
+queue_no: 30
 ---
 
 ## Copy

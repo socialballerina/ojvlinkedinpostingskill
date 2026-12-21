@@ -10,7 +10,7 @@ expires: 2028-05-23
 expiry_note: Completed history, 1989 to 1991, from Toyota's and Lexus's own pages. Durable.
 status: library
 voice: company-page
-queue_no: 42
+queue_no: 40
 ---
 
 ## Copy

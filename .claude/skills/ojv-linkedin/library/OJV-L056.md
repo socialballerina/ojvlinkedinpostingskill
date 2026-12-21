@@ -10,7 +10,7 @@ expires: 2028-06-07
 expiry_note: Built on FY17 and FY19 segment shares and the completed 2022 sale. Durable. The series deliberately stops at FY19 because later segment definitions changed.
 status: library
 voice: company-page
-queue_no: 51
+queue_no: 50
 ---
 
 ## Copy

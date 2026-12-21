@@ -10,7 +10,7 @@ expires: 2028-06-07
 expiry_note: Built on closed full-year 2022 and 2025 figures, the December 2022 trial readout and the Q3 2026 quarter, all from company releases and SEC filings. Durable.
 status: library
 voice: company-page
-queue_no: 55
+queue_no: 54
 ---
 
 ## Copy

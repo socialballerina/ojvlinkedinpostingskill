@@ -10,7 +10,7 @@ expires: 2028-05-23
 expiry_note: Completed entry case, 2014 to 2019, dated in the copy to TCL's September 2019 release. Durable as history; the copy makes no claim about TCL's US position today.
 status: library
 voice: company-page
-queue_no: 47
+queue_no: 46
 ---
 
 ## Copy

@@ -10,7 +10,7 @@ expires: 2028-06-07
 expiry_note: Built on the 1974 entry and the FY2025 10-K (filed February 2026). Durable. If a later 10-K shows Japan below half of adjusted revenues, re-read the hook before posting.
 status: library
 voice: company-page
-queue_no: 57
+queue_no: 62
 ---
 
 ## Copy
